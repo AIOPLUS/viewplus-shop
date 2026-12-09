@@ -1,6 +1,6 @@
 # viewplus-shop
 
-Webshop van View Plus, live op https://shop.viewplus.io (sinds 26-09-2026): live volgerstellers (reseller van Smiirl) voor zes platformen en een teller naar keuze. De centrale instructies (bedrijf, labels, tools, werkafspraken) staan in de hub `AIOPLUS/claude`: lokaal `../CLAUDE.md`; in een cloud-chat haalt de SessionStart-hook ze op. Dit bestand bevat alleen wat specifiek is voor deze repo; de werking staat in `README.md`.
+Webshop van View Plus, live op https://shop.viewplus.io (sinds 26-09-2026): live volgerstellers (reseller van Smiirl) voor zes platformen en een teller naar keuze. De instructies van View Plus (bedrijf, tools, werkafspraken) staan in de repo `AIOPLUS/viewplus`: lokaal `../CLAUDE.md` (`C:\Users\jorda\ViewPlus`); in een cloud-chat haalt de SessionStart-hook ze op. Dit bestand bevat alleen wat specifiek is voor deze repo; de werking staat in `README.md`.
 
 **Main staat direct live.** Werk op een branch, draai `npm run check`, open een PR en merge pas na een groene check en Jordans akkoord.
 

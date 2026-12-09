@@ -6,7 +6,7 @@ ingangsdatum: "26 september 2026"
 
 ## Artikel 1 – Definities
 
-1.1 **View Plus**: de onderneming die onder de naam View Plus producten verkoopt via de View Plus Shop (shop.viewplus.io) en deze verkoopvoorwaarden hanteert. View Plus is een label van AIO Plus.
+1.1 **View Plus**: de onderneming die onder de naam View Plus producten verkoopt via de View Plus Shop (shop.viewplus.io) en deze verkoopvoorwaarden hanteert.
 
 1.2 **Koper**: de natuurlijke persoon handelend in de uitoefening van beroep of bedrijf, of de rechtspersoon, die een bestelling plaatst.
 
