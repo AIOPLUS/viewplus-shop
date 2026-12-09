@@ -17,7 +17,7 @@ Deze privacyverklaring beschrijft hoe View Plus persoonsgegevens verwerkt in het
 
 ## 2. Verwerkingsverantwoordelijke
 
-View Plus is een label van AIO Plus. View Plus is verwerkingsverantwoordelijke voor de verwerking van persoonsgegevens voor zover het gaat om:
+View Plus is verwerkingsverantwoordelijke voor de verwerking van persoonsgegevens voor zover het gaat om:
 
 - klant- en contractgegevens;
 - facturatiegegevens;
